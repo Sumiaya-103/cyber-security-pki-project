@@ -37,12 +37,6 @@ This project demonstrates securing a networked system using **Public Key Infrast
 - Used **Wireshark** to monitor TLS and TCP handshakes.
 - Verified secure communication between client and server.
 
-
-## Author
-**Sumiaya Ahmed**  
-Email: [sumaiyaahmedcse@gmail.com](mailto:sumaiyaahmedcse@gmail.com)  
----
-
 ## Learning Outcome
 - Learned to establish a **complete PKI hierarchy**
 - Configured **secure web hosting**
